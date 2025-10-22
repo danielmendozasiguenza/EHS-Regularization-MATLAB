@@ -1,2 +1,2 @@
-# EHS-Regularization-MATLAB
-EHS-Regularization
+This repository provides the MATLAB scripts developed for the study “An Exploration of Criteria to Optimize Regularization in Ensemble Hydrograph Separation.”
+The method introduces a systematic approach to determine the optimal regularization parameter in EHS through three complementary criteria—fidelity, smoothness, and stability—to ensure predictive reliability and numerical robustness in the estimation of Transit Time Distributions (TTDs).
