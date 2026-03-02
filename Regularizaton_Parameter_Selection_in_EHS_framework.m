@@ -31,9 +31,6 @@
 % load PA_25.dat; DATA = PA_25;
 % load MF_25.dat; DATA = MF_25;
 
-% Dataset name (used for exporting results)
-nombre = 'MF_O18_25';
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %% ===================== USER-DEFINED PARAMETERS ==========================
@@ -235,6 +232,7 @@ fprintf('vstf = %.6f\n', vstf_m );      %Stability-Fidelity
 fprintf('vr    = %.6f\n', vr_m);        %Smothness-Stability-Fidelity
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 
 
